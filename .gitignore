@@ -1,0 +1,9 @@
+# Data mentah & hasil: tidak ikut ter-commit
+data/
+logs/
+*.log
+*.tar.gz
+# File sensitif
+*.pem
+id_*
+.env
