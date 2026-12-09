@@ -10,7 +10,6 @@ Pipeline otomatis data gempa BMKG (Workshop Sistem Operasi dan Jaringan).
 - scripts/ : skrip Bash (ingest, clean, archive, generate dashboard)
 - config/  : konfigurasi (cron, Apache)
 - web/     : template dashboard HTML/CSS
-- docs/    : dokumentasi
 
 ## Alur Branch
 - main : versi stabil (diberi tag)
