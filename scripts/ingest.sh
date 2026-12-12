@@ -7,8 +7,8 @@ mkdir -p "$RAW"
 
 bash $BASE/scripts/check_network.sh
 
-curl -fsS --retry 3 --max-time 30 \
-  https://data.bmkg.go.id/DataMKG/TEWS/gempaterkini.json \
+curl -fsSL --max-redirs 5 --retry 3 --max-time 30 \
+  https://www.bmkg.go.id/publik/gempa/m5 \
   -o "$RAW/gempa_$(date +%H%M%S).json"
 
 cp /var/log/apache2/access.log "$RAW/access.log" 2>/dev/null \
