@@ -1,0 +1,5 @@
+PATH=/usr/local/bin:/usr/bin:/bin
+# Pipeline tiap 1 menit
+*/1 * * * * /opt/pipeline/scripts/cron_run.sh
+# Backup tiap 15 menit
+5,20,35,50 * * * * /opt/pipeline/scripts/backup.sh >> /opt/pipeline/logs/backup.log 2>&1

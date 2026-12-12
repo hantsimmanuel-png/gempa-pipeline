@@ -1,0 +1,4 @@
+#!/bin/bash
+set -euo pipefail
+mkdir -p /opt/pipeline/logs
+echo "[$(date '+%F %T')] post-merge dijalankan pada branch $(git rev-parse --abbrev-ref HEAD)" >> /opt/pipeline/logs/deploy.log
