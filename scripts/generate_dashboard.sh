@@ -76,7 +76,7 @@ footer{color:var(--muted);font-size:.8rem;padding:1.2rem 0}
 <div class="wrap"><table>
 <tr><th>Waktu</th><th>Magnitudo</th><th>Kedalaman</th><th>Lintang</th><th>Bujur</th><th>Wilayah</th></tr>
 $ROWS</table></div>
-<footer>Sumber data: BMKG (data.bmkg.go.id) &middot; Dibuat otomatis oleh pipeline Bash</footer>
+<footer>Sumber data: BMKG (data.bmkg.go.id) &middot; Dibuat oleh Kelompok 2</footer>
 </main></body></html>
 HTML
 echo "[OK] Dashboard dibuat: $WEB/index.html"
